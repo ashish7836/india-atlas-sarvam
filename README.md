@@ -2,7 +2,7 @@
 
 A single-page, self-contained atlas of India's new, ongoing and proposed infrastructure, deep-tech and strategic projects.
 
-**Live:** https://ashish7836.github.io/india-atlas/
+**Live:** https://ashish7836.github.io/india-atlas-sarvam/
 
 ## What it is
 
