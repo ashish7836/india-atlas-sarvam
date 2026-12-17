@@ -1336,7 +1336,7 @@ html[data-theme="light"] .cluster div{color:#101527;border-color:rgba(16,21,39,.
         </section>
 
         <section class="section" id="sectors">
-          <h2>All sectors <span class="tagline">43 sectors</span></h2>
+          <h2>All sectors <span class="tagline" id="sectorCount">sectors</span></h2>
           <p class="sub">Tap a sector to open the map filtered to it. The bar under each tile shows the status mix inside that sector.</p>
           <div class="sectors-grid" id="sectorGrid"></div>
         </section>
@@ -1559,6 +1559,7 @@ function buildDashboard(){
   const states = Object.keys(countBy(items.filter(i=>i.stt!=="Multi-state"), i=>i.stt));
   $("#hStates").textContent = states.length;
   $("#hSectors").textContent = sectorList.length;
+  if($("#sectorCount")) $("#sectorCount").textContent = sectorList.length + " sectors";
   $("#cSectors").textContent = items.length;
   $("#cDefence").textContent = items.filter(i=>i.t.some(t=>["army","navy","iaf","deal"].includes(t))
       || (["defence","aerospace","ship"].includes(i.s) && !i.t.some(t=>["army","navy","iaf"].includes(t)))).length;
