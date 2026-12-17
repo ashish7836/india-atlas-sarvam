@@ -4,6 +4,8 @@ A single-page, self-contained atlas of India's new, ongoing and proposed infrast
 
 **Live:** https://ashish7836.github.io/india-atlas-sarvam/
 
+![India Atlas — dashboard](preview-dashboard.png)
+
 ## What it is
 
 One HTML file with no build step, no CDN and no map tiles — open it anywhere, including offline.
