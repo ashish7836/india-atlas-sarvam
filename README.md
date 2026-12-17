@@ -15,6 +15,12 @@ One HTML file with no build step, no CDN and no map tiles — open it anywhere, 
 - **Map**: embedded India state outline, marker shape per sector group, glyph per sector, status badges, animated routes, clusters coloured by sector mix, state density shading, city labels, area/status/kind filters, shareable URLs
 - **Update button**: copies a prompt that tells an assistant to research what changed, edit the data in place and republish
 
+## Screenshots
+
+| Dashboard | Map | Detail view |
+| --- | --- | --- |
+| ![Dashboard](preview-dashboard.png) | ![Map](preview-map.png) | ![Detail](preview-detail.png) |
+
 ## Data
 
 All data lives in `window.DATA` inside `index.html`:
